@@ -1,5 +1,15 @@
 # NoSplitNX
 
+> **About this fork.** This is a fork of [IamCarron/NoSplitNX](https://github.com/IamCarron/NoSplitNX) with a fix for ROM hacks that need a bigger save than the game they're based on. Everything else is the original project, so all the credit goes there.
+>
+> **What it fixes:** some Black 2 / White 2 hacks, like *Boundless Black 2*, save to 1 MB of flash instead of Black 2's 512 KB (the hack keeps extra data at `0xA0000` and its backup copy past `0xDD000`). The emulated cartridge only had 512 KB, so everything written past that wrapped around onto the start of the save. In game you got "Save error.", and on the next boot "the save file will be erased due to corruption". With this fork the save grows to 1 MB the first time the game reaches past 512 KB, and a 1 MB `.sav` is loaded whole.
+>
+> **Boundless Black 2 needs one more step:** the hack changes the ROM's game code to `IMWE`, which NoSplitNX doesn't recognise as Black 2. Set the 4 bytes at offset `0x0C` of the ROM back to `IREO` (and fix the header checksum at `0x15E`, CRC-16 of bytes `0x00`–`0x15D`, as any NDS header tool does). Nothing else in the ROM changes.
+>
+> **If you already have a broken save** from the original version, it can't be repaired: start a new game, and don't load save states made before the fix (they bring the broken save back with them). The first full save of a new game takes around 50 seconds, which is normal.
+>
+> Downloads are in this fork's [releases](../../releases). The in-app updater checks this fork too, so it won't swap you back to a build without the fix. The fix itself is on the `boundless-fixes` branch.
+
 **Every DS, GBA and GB/GBC Pokémon game in one Nintendo Switch homebrew: one screen, widescreen, 60 fps at 720p, with a built-in PokeDaisy Companion, Field HUD, Quick Menu and Rewind.** No more squinting at two stacked DS screens.
 
 NoSplitNX is a Switch-only program with a console-style game list, a built-in DS core and a built-in GB/GBC/GBA player. It handles clean games, regional versions and ROM hacks, and has HOME Menu icons, cover downloads, cheats, RetroAchievements and a live PokeDaisy Companion (Pokédex, Party, Bag, World Map and Walkthrough Guide). You bring your own ROMs; the download contains no game code or assets.
