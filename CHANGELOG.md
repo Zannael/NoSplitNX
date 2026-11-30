@@ -3,6 +3,8 @@
 
 ## Unreleased
 
+- Fixed missing pieces of the professor and Minccino in the Boundless Black 2 introduction on Switch.
+
 
 ## v1.3.0-beta.7 — Switch-First Cleanup, Standalone Companion & GBA Fast Forward
 
