@@ -4,6 +4,7 @@
 ## Unreleased
 
 - Fixed missing pieces of the professor and Minccino in the Boundless Black 2 introduction on Switch.
+- On Switch, the 60 FPS option pauses its extra frames when the game slows down and tries them again after normal speed has recovered.
 
 
 ## v1.3.0-beta.7 — Switch-First Cleanup, Standalone Companion & GBA Fast Forward
