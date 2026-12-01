@@ -108,6 +108,7 @@ Every button can be remapped under **Controls → Keys and Buttons**. In GBA gam
 
 ## Features in the games
 
+- **60 FPS (DS):** adds in-between 3D frames where the game can keep up. If the game slows down, NoSplitNX pauses interpolation and tries it again when normal speed returns. **FPS Counter** under **Settings → Graphics** shows how many frames reach the screen.
 - **Overworld zoom and look around (DS):** zoom steps of 1×, 1.5× and 2×, plus panning with the Right Stick. The view zooms back in for dialogue, menus and battles if **Auto Zoom In** is on.
 - **Battle button styles:** the games' own Gen 5 buttons (**Strip**, the default) with Poké Ball party bars, plus **Sun and Moon**, **Corner**, **Panel** and **Classic**. HG-Engine's Mega Evolution button is supported in HeartGold and SoulSilver hacks.
 - **Fast forward:** hold or toggle ZR.
